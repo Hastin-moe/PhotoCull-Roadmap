@@ -18,4 +18,4 @@ Copyright © 2026 Hastin-moe
 以下在总规划中提及的软件项目均**不适用**本仓库的 CC BY 4.0 文档许可，分别遵循各自独立的许可协议与仓库边界：
 
 1. **专有软件（All Rights Reserved）**：`PhotoCullGeRE`、`PhotoCullGeRE Studio`、`PhotoCullRE`、`portrait-guidance` 客户端及核心软件本体均为专有软件，版权所有，保留所有权利。
-2. **独立开源软件（GPL-3.0-or-later）**：独立物理光谱胶片暗房 **`GeRE-Film`** *(待验收后公开发布)*（及历史公开归档 [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)）以 **GNU General Public License v3.0 or later（GPL-3.0-or-later）** 独立开源发布；其底层物理光谱模拟基于 Andrea Volpato 开发的 [`spektrafilm`](https://github.com/andreavolpato/spektrafilm)（GPLv3 / 光谱数据 CC BY-SA 4.0），与所有专有主程序保持 100% 源码、进程与安装包物理隔离。
+2. **独立开源软件（GPL-3.0-or-later）**：独立物理光谱胶片暗房 **`GeRE-Film`** *(待验收后公开发布)*（及旧 1.0 历史插件仓 `GeRE-Film-Legacy`，当前暂转私有归档、待后续合适时机重新放出）以 **GNU General Public License v3.0 or later（GPL-3.0-or-later）** 独立开源发布；其底层物理光谱模拟基于 Andrea Volpato 开发的 [`spektrafilm`](https://github.com/andreavolpato/spektrafilm)（GPLv3 / 光谱数据 CC BY-SA 4.0），与所有专有主程序保持 100% 源码、进程与安装包物理隔离。

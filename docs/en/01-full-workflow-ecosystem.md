@@ -86,7 +86,7 @@ Handles the highest-volume stage of photography production — filtering out mis
   - **Next Verification & Release Steps**:
     1. Native Windows 11 + NVIDIA RTX verification of CUDA rendering, Edge WebView2 window, and portable packaging;
     2. Manual macOS Finder open-with and physical camera-card zero-write verification;
-    3. Public GitHub Releases rollout after dual-platform sign-off (legacy plugin archived at [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)).
+    3. Public GitHub Releases rollout after dual-platform sign-off (legacy 1.0 plugin temporarily held in private archive `GeRE-Film-Legacy`, to be reopened when appropriate).
 
 ---
 

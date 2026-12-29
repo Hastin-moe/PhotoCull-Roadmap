@@ -59,5 +59,5 @@ To eliminate fragmentation, doc drift, and dead links, the public footprint cons
 
 ### Privatized & Public Read-Only Archive Notes
 
-- **Merged / Retired Private Archives (unlinked publicly)**: `GeRE-Studio` (legacy macOS Studio baseline; macOS Studio discontinued), `GeRE-Changelog` (consolidated into this repo), `GeRE-Studio-Core` (retired macOS source), and active proprietary core source repositories.
-- **Public Read-Only Historical Archives**: Only [`Hastin-moe/GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy) (legacy 1.0 plugin preserved publicly for GPLv3 compliance) and [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide) (early `Pre-A` prototype provenance).
+- **Merged / Retired Private Archives (unlinked publicly)**: `GeRE-Studio` (legacy macOS Studio baseline; macOS Studio discontinued), `GeRE-Changelog` (consolidated into this repo), `GeRE-Studio-Core` (retired macOS source), `GeRE-Film-Legacy` (legacy 1.0 plugin temporarily held in private archive, to be reopened when appropriate), and active proprietary core source repositories.
+- **Public Read-Only Historical Archives**: Only [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide) (early `Pre-A` prototype provenance).

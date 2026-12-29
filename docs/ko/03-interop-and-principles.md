@@ -59,5 +59,5 @@
 
 ### 비공개 봉인 및 공개 유지 아카이브 안내
 
-- **통합 / 종료된 비공개 아카이브（공개 링크 미기재）**: `GeRE-Studio`（구 macOS 베이스라인, macOS Studio 종료）, `GeRE-Changelog`（본 저장소로 완전 통합）, `GeRE-Studio-Core`（구 Mac 소스）및 각 독점 핵심 소스 저장소.
-- **공개 유지 읽기 전용 아카이브**: [`Hastin-moe/GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)（구 1.0 플러그인, GPLv3 준수를 위해 공개 유지）및 [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（초기 `Pre-A` 프로토타입 이력）.
+- **통합 / 종료된 비공개 아카이브（공개 링크 미기재）**: `GeRE-Studio`（구 macOS 베이스라인, macOS Studio 종료）, `GeRE-Changelog`（본 저장소로 완전 통합）, `GeRE-Studio-Core`（구 Mac 소스）, `GeRE-Film-Legacy`（구 1.0 플러그인 이력, 임시 비공개 아카이브·향후 적절한 시점에 재공개 예정）및 각 독점 핵심 소스 저장소.
+- **공개 유지 읽기 전용 아카이브**: [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（초기 `Pre-A` 프로토타입 이력）.

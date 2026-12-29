@@ -59,5 +59,5 @@
 
 ### 私有封存与公开留存归档说明
 
-- **已合并 / 退役转私有归档仓（不再对外展示链接）**：`GeRE-Studio`（旧 macOS 桌面基线，已取消 Mac Studio 支持）、`GeRE-Changelog`（内容已全部并入本仓）、`GeRE-Studio-Core`（旧 Mac 私有源码）及各现役专有核心源码仓。
-- **公开只读历史归档仓**：仅保留 [`Hastin-moe/GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)（早期 1.0 插件版，按 GPLv3 合规要求保持公开只读留存）与 [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（早期 `Pre-A` 原型沿革）。
+- **已合并 / 退役转私有归档仓（不再对外展示链接）**：`GeRE-Studio`（旧 macOS 桌面基线，已取消 Mac Studio 支持）、`GeRE-Changelog`（内容已全部并入本仓）、`GeRE-Studio-Core`（旧 Mac 私有源码）、`GeRE-Film-Legacy`（旧 1.0 插件历史仓，暂转私有归档、待后续合适时机再放出）及各现役专有核心源码仓。
+- **公开只读历史归档仓**：仅保留 [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（早期 `Pre-A` 原型沿革）。

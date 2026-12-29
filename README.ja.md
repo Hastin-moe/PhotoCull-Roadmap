@@ -113,4 +113,4 @@ flowchart TD
 | **`GeRE-Film`** *(両端検証後に公開予定)* | `GeRE-Film 2.0` 独立型物理スペクトルフィルム暗室（Mac Metal + Win CUDA、GPLv3 厳格分離） | 公開予定 | **GPL-3.0-or-later** · `2.0.0-beta` 準備完了 |
 | [`Hastin-moe/portrait-guidance`](https://github.com/Hastin-moe/portrait-guidance) | 独立オフライン 4 言語ポートレート撮影企画・配置図・光比ツール | Public | 連携ツール · `0.4.0` |
 
-> **アーカイブ・非公開注記**：統合・退役した旧リポジトリ（`GeRE-Studio`、`GeRE-Changelog` 等）および商用ソースリポジトリは非公開/アーカイブ化しました。公開維持される読み取り専用履歴アーカイブは [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)（GPLv3 コンプライアンス保持）および [`Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（初期原型参照）のみです。詳細は [`docs/ja/03-interop-and-principles.md`](docs/ja/03-interop-and-principles.md)、[`仓库说明.md`](仓库说明.md)、[`LICENSE.md`](LICENSE.md) をご覧ください。
+> **アーカイブ・非公開注記**：統合・退役した旧リポジトリ（`GeRE-Studio`、`GeRE-Changelog`、`GeRE-Film-Legacy` 等）および商用ソースリポジトリは非公開アーカイブ化しました（今後の適切な時期に再公開予定）。公開維持される読み取り専用履歴アーカイブは [`Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（初期原型参照）のみです。詳細は [`docs/ja/03-interop-and-principles.md`](docs/ja/03-interop-and-principles.md)、[`仓库说明.md`](仓库说明.md)、[`LICENSE.md`](LICENSE.md) をご覧ください。

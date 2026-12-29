@@ -113,4 +113,4 @@ flowchart TD
 | **`GeRE-Film`** *(待双端验收后公开)* | `GeRE-Film 2.0` 独立自启动物理光谱胶片暗房（Mac Metal + Win CUDA，与专有程序严格隔离） | 即将公开 | **GPL-3.0-or-later** · `2.0.0-beta` 就绪 |
 | [`Hastin-moe/portrait-guidance`](https://github.com/Hastin-moe/portrait-guidance) | 前期人像拍摄策划、场地图、灯位光比与现场进度工具（独立配套项目） | Public | 独立配套 · `0.4.0` |
 
-> **归档与私有说明**：已合并/退役的历史仓（`GeRE-Studio`、`GeRE-Changelog` 等）及各专有核心源码仓均已转为私有或封存；公开留存的历史只读归档仓仅保留 [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)（GPLv3 合规留存）与 [`Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（早期原型追溯），详见 [`docs/zh-CN/03-interop-and-principles.md`](docs/zh-CN/03-interop-and-principles.md)。仓库结构见 [`仓库说明.md`](仓库说明.md)，许可隔离声明见 [`LICENSE.md`](LICENSE.md)。
+> **归档与私有说明**：已合并/退役的历史仓（`GeRE-Studio`、`GeRE-Changelog`、`GeRE-Film-Legacy` 等）及各专有核心源码仓均已转为私有归档（按需待后续重新放出）；公开留存的历史只读归档仓仅保留 [`Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（早期原型追溯），详见 [`docs/zh-CN/03-interop-and-principles.md`](docs/zh-CN/03-interop-and-principles.md)。仓库结构见 [`仓库说明.md`](仓库说明.md)，许可隔离声明见 [`LICENSE.md`](LICENSE.md)。

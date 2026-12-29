@@ -59,5 +59,5 @@
 
 ### 非公開アーカイブと公開維持アーカイブ
 
-- **統合・退役済み非公開アーカイブ（公開リンク非掲載）**：`GeRE-Studio`（旧 macOS 基盤、macOS Studio 終了）、`GeRE-Changelog`（本リポジトリへ統合済み）、`GeRE-Studio-Core`（旧 Mac ソース）および各商用コアソースリポジトリ。
-- **公開維持の読み取り専用アーカイブ**：[`Hastin-moe/GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)（旧 1.0 プラグイン、GPLv3 コンプライアンス保持のため公開維持）および [`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（初期 `Pre-A` 原型沿革）。
+- **統合・退役済み非公開アーカイブ（公開リンク非掲載）**：`GeRE-Studio`（旧 macOS 基盤、macOS Studio 終了）、`GeRE-Changelog`（本リポジトリへ統合済み）、`GeRE-Studio-Core`（旧 Mac ソース）、`GeRE-Film-Legacy`（旧 1.0 プラグイン履歴、一時非公開アーカイブ・今後の適切な時期に再公開予定）および各商用コアソースリポジトリ。
+- **公開維持の読み取り専用アーカイブ**：[`Hastin-moe/Photo-cull-RE-Claude-guide`](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide)（初期 `Pre-A` 原型沿革）。

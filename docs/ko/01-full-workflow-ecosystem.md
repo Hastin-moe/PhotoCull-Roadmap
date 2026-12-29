@@ -83,7 +83,7 @@ flowchart TD
   4. **10× 독립 엔진**: `< 50 ms` 표준 라이브러리 콜드 부팅, `pywebview` 독립 네이티브 창, 상주 GPU 커널 및 3단계 유계 파이프라인(8GB Apple M1 정상 메모리 `< 250 MB`).
 - **현재 상태 및 계획**:
   - **완료 (`2.0.0-beta` 배포 준비 완료)**: 독립 네이티브 창 탑재, macOS `GeRE-Film.app` 무손실 경량화(`347.3 MB` / zip `127.7 MB`), 5개국어 UI 및 GPLv3 격리(Windows 빌드에 독점 NVIDIA CUDA DLL 미포함) 검증 완료.
-  - **다음 검증 및 배포**: Windows 11 + NVIDIA RTX 실기 검증 및 macOS 실기 카드 무쓰기 최종 점검 후 GitHub Releases 배포(구 플러그인은 [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)에 보관).
+  - **다음 검증 및 배포**: Windows 11 + NVIDIA RTX 실기 검증 및 macOS 실기 카드 무쓰기 최종 점검 후 GitHub Releases 배포(구 플러그인은 `GeRE-Film-Legacy`로 임시 비공개 아카이브 보관 중).
 
 ---
 

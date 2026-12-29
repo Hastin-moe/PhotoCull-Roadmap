@@ -83,7 +83,7 @@ flowchart TD
   4. **10× 独立設計**：`< 50 ms` 標準ライブラリ冷起動、`pywebview` 独立ネイティブウィンドウ、常駐 GPU カーネル、3 段有界パイプラインにより 8GB Apple M1 でも定常メモリ `< 250 MB` を維持。
 - **現在状態と計画**：
   - **完了（`2.0.0-beta` 出力準備完了）**：独立ネイティブウィンドウ実装、macOS `GeRE-Film.app` を `347.3 MB`（zip `127.7 MB`）まで無劣化軽量化、5 言語 UI と GPLv3 完全隔離（Windows ビルドへの NVIDIA 専有 DLL 同梱を厳禁）を検証済み。
-  - **次ステップ**：Windows 11 + NVIDIA RTX 実機検証・macOS 実機カード零書込最終確認を経て、GitHub Releases 展開へ移行（旧プラグイン版は [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy) に保管）。
+  - **次ステップ**：Windows 11 + NVIDIA RTX 実機検証・macOS 実機カード零書込最終確認を経て、GitHub Releases 展開へ移行（旧プラグイン版は `GeRE-Film-Legacy` にて一時非公開アーカイブ中）。
 
 ---
 

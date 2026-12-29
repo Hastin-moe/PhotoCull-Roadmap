@@ -86,7 +86,7 @@ flowchart TD
   - **下一步待驗收與發布**：
     1. Windows 11 + NVIDIA RTX 實機驗證 CUDA 管線、Edge WebView2 原生視窗與可攜式打包；
     2. macOS 實機 Finder 開啟方式與實體記憶卡零寫入人工終驗；
-    3. 完成雙端驗收後依專案節奏推進公開版本與 GitHub Releases 分發（早期舊外掛歸檔於 [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)）。
+    3. 完成雙端驗收後依專案節奏推進公開版本與 GitHub Releases 分發（早期舊外掛暫私有歸檔於 `GeRE-Film-Legacy`，待後續合適時機再放出）。
 
 ---
 
